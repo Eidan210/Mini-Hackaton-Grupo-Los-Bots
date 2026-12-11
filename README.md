@@ -1,4 +1,32 @@
-# CampusControl · Sistema Central de Gestión Operativa
+<div align="center">
+
+<a href="https://mini-hackaton-grupo-los-bots.onrender.com">
+  <img src="docs/assets/banner.svg" alt="CampusControl" width="100%"/>
+</a>
+
+<br/>
+
+[![Demo](https://img.shields.io/badge/Demo-en_vivo-0E7490?style=for-the-badge&logo=render&logoColor=white)](https://mini-hackaton-grupo-los-bots.onrender.com)
+![React](https://img.shields.io/badge/React-19-0E7490?style=for-the-badge&logo=react&logoColor=white)
+![Express](https://img.shields.io/badge/Express-5-0E7490?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Supabase-0E7490?style=for-the-badge&logo=postgresql&logoColor=white)
+![IA](https://img.shields.io/badge/IA-Nemotron_3-0E7490?style=for-the-badge&logo=nvidia&logoColor=white)
+
+**Un solo sistema para la operación del campus.**<br/>
+Reserva espacios, presta equipos y reporta incidencias que una IA prioriza.
+
+[Recorrido por la app](#recorrido-por-la-app) ·
+[Stack](#stack) ·
+[Uso de la IA (justificación)](#uso-de-la-ia-justificación) ·
+[Reglas de negocio (server/rules.js)](#reglas-de-negocio-serverrulesjs) ·
+[Instalación y ejecución](#instalación-y-ejecución) ·
+[Integrantes y roles](#integrantes-y-roles)
+
+</div>
+
+---
+
+## Sobre el proyecto
 
 Hackatón Campuslands **"El campus bajo presión"** · Grupo **Los Bots**
 
@@ -171,3 +199,8 @@ el frontend compilado.
 ## Idea de automatización
 
 Ver [docs/idea-n8n.md](docs/idea-n8n.md) (rama `juan`). Contrato de la API en [docs/API.md](docs/API.md).
+
+<div align="center">
+<br/>
+<sub>Hecho por el grupo Los Bots · Hackatón Campuslands · <a href="https://eidan210.github.io/portafolio-junior/">Portafolio de Eidan210</a></sub>
+</div>
