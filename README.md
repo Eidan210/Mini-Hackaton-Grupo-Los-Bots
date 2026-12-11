@@ -34,6 +34,8 @@ Un solo sistema para **reservar espacios**, **prestar equipos** y **reportar inc
 (**Nemotron 3 Ultra** de NVIDIA, vía OpenRouter) clasifica y prioriza cada incidencia y propone alternativas cuando una reserva
 se rechaza. Las reglas de negocio viven en un único archivo (`server/rules.js`) para poder cambiarlas en vivo.
 
+<img src="docs/assets/features.svg" alt="Reservas, préstamos, incidencias con IA y reglas en vivo" width="100%"/>
+
 ## Recorrido por la app
 
 ![Recorrido por CampusControl](docs/demo.gif)
@@ -108,6 +110,8 @@ mandar un equipo a revisión) las aplica el backend según las reglas, no la IA.
 **Cambio en vivo:** se edita `CONFIG` en `server/rules.js` (por ejemplo `reservas.maxHoras: 2`), se guarda y
 el servidor se reinicia solo con `npm run dev`. La pantalla **Reglas activas** las muestra en lenguaje
 cotidiano y el administrador puede desactivar o reactivar cada una (se guarda en la tabla `rule_state`).
+
+<img src="docs/assets/flow.svg" alt="Solicitud, reglas, rechazo y alternativas de la IA" width="100%"/>
 
 ## Datos oficiales: capacidad instalada del campus
 

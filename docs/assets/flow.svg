@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" width="1000" height="150" role="img" aria-labelledby="t d">
+  <title id="t">Cómo se decide una reserva</title>
+  <desc id="d">Solicitud, reglas, resultado y alternativas</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path class="tip" d="M0 0 L10 5 L0 10 Z"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; text-anchor: middle; }
+    .box { fill: #ffffff; stroke-width: 2.5; }
+    .label { fill: #111827; font-size: 18px; font-weight: 700; }
+    .sub { fill: #6b7280; font-size: 13px; }
+    .tip { fill: #9ca3af; }
+    .line { stroke: #9ca3af; stroke-width: 2.5; fill: none; stroke-dasharray: 7 6; animation: dash 1.4s linear infinite; }
+    @keyframes dash { to { stroke-dashoffset: -13; } }
+    @media (prefers-reduced-motion: reduce) { .line { animation: none; } }
+    @media (prefers-color-scheme: dark) {
+      .box { fill: #161b22; }
+      .label { fill: #f0f6fc; }
+      .sub { fill: #9ca3af; }
+      .tip { fill: #6b7280; }
+      .line { stroke: #6b7280; }
+    }
+  </style>
+  <g class="line">
+    <path d="M226 75 H258" marker-end="url(#arrow)"/>
+    <path d="M483 75 H515" marker-end="url(#arrow)"/>
+    <path d="M740 75 H772" marker-end="url(#arrow)"/>
+  </g>
+  <rect class="box" x="4" y="30" width="222" height="90" rx="14" stroke="#0e7490"/>
+  <text class="label" x="115" y="70">Solicitud</text>
+  <text class="sub" x="115" y="94">espacio y horario</text>
+  <rect class="box" x="260" y="30" width="222" height="90" rx="14" stroke="#7c3aed"/>
+  <text class="label" x="372" y="70">Reglas</text>
+  <text class="sub" x="372" y="94">R1 a R7</text>
+  <rect class="box" x="517" y="30" width="222" height="90" rx="14" stroke="#dc2626"/>
+  <text class="label" x="628" y="70">Rechazo</text>
+  <text class="sub" x="628" y="94">si no cumple</text>
+  <rect class="box" x="774" y="30" width="222" height="90" rx="14" stroke="#15803d"/>
+  <text class="label" x="885" y="70">IA</text>
+  <text class="sub" x="885" y="94">propone alternativas</text>
+</svg>
